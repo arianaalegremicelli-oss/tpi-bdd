@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Votación Electrónica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Votación Electrónica</h1>
+  
+  <div id="opciones">
+    <button onclick="emitirVoto('Opción A')">Votar Opción A</button>
+    <button onclick="emitirVoto('Opción B')">Votar Opción B</button>
+  </div>
+
+  <h2>Resultados</h2>
+  <div id="resultados"></div>
+
+  <h2>Log crudo de votos</h2>
+  <div id="log" style="text-align: left; background: #eee; padding: 10px; border-radius: 5px; margin: 20px auto; max-width: 600px; overflow-x: auto;"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
